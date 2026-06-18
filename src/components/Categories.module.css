@@ -1,0 +1,133 @@
+.section {
+  width: 100%;
+  padding: 3rem 1rem;
+  box-sizing: border-box;
+}
+
+/* COMPACT WRAPPER: Limits bento container widths so elements don't get massive on desktop */
+.bentoContainer {
+  max-width: 950px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.bentoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem; /* Matches your crisp screenshot grids layout perfectly */
+  width: 100%;
+}
+
+/* Core Card Scaling Definitions */
+.card {
+  position: relative;
+  border-radius: 44px; /* Perfectly curved corners to match the uploaded design image */
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Text Content Card Container */
+.contentCard {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 1.25rem; /* Margins around the floating card container */
+  box-sizing: border-box;
+}
+
+/* Translucent Glassmorphic Floating Panel */
+.frostedOverlay {
+  background: rgba(255, 255, 255, 0.74);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 34px;
+  padding: 1.6rem 1.4rem 1.4rem;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center; /* Centers title and description typography natively */
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+}
+
+.cardTitle {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #1a1c1e;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.3px;
+}
+
+.cardText {
+  font-size: 0.82rem;
+  color: #444b52;
+  line-height: 1.45;
+  margin: 0 0 1.25rem 0;
+}
+
+/* Flex Container to force absolute centering of the action control pill */
+.btnWrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Pill-Shaped Action Controls */
+.actionBtn {
+  background-color: #1e2229;
+  border: none;
+  outline: none;
+  width: 82px; /* Fits screenshot proportion dimensions perfectly */
+  height: 44px;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.arrowIcon {
+  color: #a3e635; /* Neon green layout highlight accent */
+  font-size: 1.15rem;
+}
+
+.actionBtn:hover {
+  background-color: #111316;
+  transform: scale(1.04);
+}
+
+/* Standalone photography styles */
+.imageCard {
+  transition: transform 0.3s ease;
+}
+
+/* --- Perfect Responsive Breakdown Adaptations --- */
+@media (max-width: 680px) {
+  .section {
+    padding: 1.5rem 0.75rem;
+  }
+
+  .bentoGrid {
+    grid-template-columns: 1fr; /* Seamless single-column layout stack on mobile */
+    gap: 1.2rem;
+  }
+
+  .card {
+    border-radius: 32px;
+    aspect-ratio: auto;
+    min-height: 350px; /* Safe heights to ensure glass layout doesn't pinch text */
+  }
+
+  .contentCard {
+    padding: 0.85rem;
+  }
+
+  .frostedOverlay {
+    border-radius: 24px;
+    padding: 1.4rem 1.1rem;
+  }
+}

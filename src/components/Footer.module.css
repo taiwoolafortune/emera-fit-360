@@ -1,0 +1,193 @@
+.footer {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem 2.5rem;
+  box-sizing: border-box;
+}
+
+/* Dark Newsletter Banner Box */
+.newsletterCard {
+  background-color: #202327;
+  color: #ffffff;
+  border-radius: 32px;
+  padding: 4.5rem 2rem;
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  color: #9ca3af;
+  font-size: 1rem;
+  max-width: 680px;
+  margin: 0 auto 3rem;
+  line-height: 1.6;
+}
+
+/* Updated detached form controls structure */
+.form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 750px;
+  margin: 0 auto;
+  text: #202327;
+}
+
+.inputField {
+  flex: 1;
+  background-color: #ffffff;
+  border: none;
+  outline: none;
+  padding: 1.2rem 2rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  color: #202327;
+}
+
+.inputField::placeholder {
+  color: #9ca3af;
+}
+
+.submitBtn {
+  background-color: #b8fe23; /* Soft neon green accent blend from design */
+  color: #202327;
+  border: none;
+  outline: none;
+  padding: 1.2rem 2.5rem;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.submitBtn:hover {
+  background-color: #a3e635;
+}
+
+/* Center Navigation Links styling */
+.linksGrid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 2rem;
+}
+
+.navLink {
+  text-decoration: none;
+  color: #202327;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+/* Bottom copyright & micro logo row styles */
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #202327;
+  font-size: 0.95rem;
+}
+
+.copyright {
+  margin: 0;
+}
+
+.metaAndLogo {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.metaLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.metaLinks a {
+  text-decoration: none;
+  color: #202327;
+  font-weight: 500;
+}
+
+.divider {
+  color: #9ca3af;
+}
+
+/* Micro branding box component match */
+.miniLogo {
+  display: flex;
+  flex-direction: column;
+
+  color: #ffffff;
+  padding: 4px 12px;
+  text-align: center;
+  line-height: 1.1;
+}
+
+.logoMain {
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.logoSub {
+  font-size: 0.55rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 1px;
+  text-transform: uppercase;
+}
+
+/* Flawless responsive breakdown adapters */
+@media (max-width: 768px) {
+  .form {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .inputField {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .submitBtn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .linksGrid {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .bottomRow {
+    flex-direction: column-reverse;
+    gap: 2rem;
+    text-align: center;
+  }
+
+  .metaAndLogo {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
